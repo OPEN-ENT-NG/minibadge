@@ -12,7 +12,7 @@ Dans le fichier 'ent-core.json.template' du projet OPEN ENT :
 
 <pre>
     {
-      "name": "fr.openent~minibadge~1.0-SNAPSHOT",
+      "name": "fr.openent~minibadge~${minibadgeVersion}",
       "config": {
         "main" : "fr.openent.minibadge.Minibadge",
         "port" : 8131,
